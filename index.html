@@ -14,12 +14,11 @@
 </head>
 <body>
 
-    <!-- Шапка: логотип, навигация, переключатель вида, профиль -->
     <header class="site-header">
         <div class="container header-inner">
 
             <a href="#home" class="logo">
-                <span class="logo-mark" aria-hidden="true">F</span>
+                <span class="logo-mark" aria-hidden="true"><img src="images/icons/logo-leaf.svg" alt=""></span>
                 <span>Fit<span>Way</span></span>
             </a>
 
@@ -32,7 +31,6 @@
             </nav>
 
             <div class="header-right">
-                <!-- Ручное переключение Auto / Desktop / Mobile -->
                 <div class="view-switch" role="group" aria-label="Переключение представления">
                     <button type="button" class="view-button active" data-view="auto" aria-pressed="true">Auto</button>
                     <button type="button" class="view-button" data-view="desktop" aria-pressed="false">Desktop</button>
@@ -48,10 +46,8 @@
         </div>
     </header>
 
-    <!-- Dashboard: Grid Areas (profile / statistics / training / schedule / recommendations) -->
     <main class="container dashboard" id="home">
 
-        <!-- Профиль: аватар, имя, цель, прогресс -->
         <section class="profile card" id="profile" aria-labelledby="profile-title">
             <div class="profile-top">
                 <div class="avatar" aria-hidden="true">АК</div>
@@ -82,7 +78,6 @@
             <p class="profile-caption">Ты уже выполнил 15 из 20 тренировок. Отличная работа!</p>
         </section>
 
-        <!-- Статистика: 4 карточки, Flexbox внутри, Grid-сетка снаружи -->
         <section class="statistics" id="statistics" aria-labelledby="stats-title">
             <div class="section-heading">
                 <div>
@@ -95,7 +90,7 @@
             <div class="stats-grid">
 
                 <article class="stat-card card">
-                    <div class="stat-icon green" aria-hidden="true">Т</div>
+                    <div class="stat-icon green" aria-hidden="true"><img src="images/icons/dumbbell.svg" alt=""></div>
                     <div class="stat-info">
                         <p>Тренировки</p>
                         <strong>12</strong>
@@ -104,7 +99,7 @@
                 </article>
 
                 <article class="stat-card card">
-                    <div class="stat-icon orange" aria-hidden="true">К</div>
+                    <div class="stat-icon orange" aria-hidden="true"><img src="images/icons/flame.svg" alt=""></div>
                     <div class="stat-info">
                         <p>Калории</p>
                         <strong>4 250</strong>
@@ -113,7 +108,7 @@
                 </article>
 
                 <article class="stat-card card">
-                    <div class="stat-icon blue" aria-hidden="true">А</div>
+                    <div class="stat-icon blue" aria-hidden="true"><img src="images/icons/activity.svg" alt=""></div>
                     <div class="stat-info">
                         <p>Активность</p>
                         <strong>38 500</strong>
@@ -122,7 +117,7 @@
                 </article>
 
                 <article class="stat-card card">
-                    <div class="stat-icon purple" aria-hidden="true">П</div>
+                    <div class="stat-icon purple" aria-hidden="true"><img src="images/icons/target.svg" alt=""></div>
                     <div class="stat-info">
                         <p>Прогресс</p>
                         <strong>75%</strong>
@@ -133,7 +128,6 @@
             </div>
         </section>
 
-        <!-- Текущая тренировка: картинка, название, параметры, кнопка -->
         <section class="training card" id="training" aria-labelledby="training-title">
             <div class="section-heading">
                 <div>
@@ -179,7 +173,6 @@
             </button>
         </section>
 
-        <!-- Расписание: список на неделю -->
         <section class="schedule card" id="schedule" aria-labelledby="schedule-title">
             <div class="section-heading">
                 <div>
@@ -250,7 +243,6 @@
             </div>
         </section>
 
-        <!-- Рекомендации: 3 карточки -->
         <section class="recommendations" id="recommendations" aria-labelledby="recommendations-title">
             <div class="section-heading">
                 <div>
@@ -290,15 +282,19 @@
 
     </main>
 
-    <!-- Подвал -->
     <footer class="site-footer">
         <div class="container footer-inner">
             <a href="#home" class="logo footer-logo">
-                <span class="logo-mark" aria-hidden="true">F</span>
+                <span class="logo-mark" aria-hidden="true"><img src="images/icons/logo-leaf.svg" alt=""></span>
                 <span>Fit<span>Way</span></span>
             </a>
 
             <p>© 2026 FitWay. Твой путь к лучшей форме.</p>
+            <div class="social-links" aria-label="Социальные сети">
+                <a href="https://vk.com/" aria-label="ВКонтакте"><img src="images/icons/vk.svg" alt=""></a>
+                <a href="https://t.me/" aria-label="Telegram"><img src="images/icons/telegram.svg" alt=""></a>
+                <a href="https://youtube.com/" aria-label="YouTube"><img src="images/icons/youtube.svg" alt=""></a>
+            </div>
             <a href="#home" class="back-top">↑ Наверх</a>
         </div>
     </footer>

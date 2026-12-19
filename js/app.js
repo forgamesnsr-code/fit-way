@@ -1,12 +1,8 @@
-/* FitWay: ручное переключение Desktop/Mobile и автоматический режим. */
-
 const viewButtons = document.querySelectorAll(".view-button");
 const startButton = document.querySelector("#start-button");
 
 let currentView = "auto";
 
-// Обновляет data-атрибут body для наглядного определения текущего режима.
-// Реальную перестройку делает CSS через @media и классы is-mobile / is-desktop.
 function updateAutoView() {
     if (currentView === "auto") {
         document.body.dataset.autoView = window.innerWidth <= 768 ? "mobile" : "desktop";
@@ -42,11 +38,8 @@ viewButtons.forEach(function (button) {
     });
 });
 
-// В режиме Auto CSS автоматически перестраивает страницу на границе 768 px.
 window.addEventListener("resize", updateAutoView);
 
-// Кнопка «Начать тренировку» — демонстрация изменения состояния.
-// Через 4 секунды возвращаем исходное состояние, чтобы можно было нажать ещё раз.
 if (startButton) {
     startButton.addEventListener("click", function () {
         const originalHTML = startButton.innerHTML;
@@ -63,5 +56,4 @@ if (startButton) {
     });
 }
 
-// Начальное состояние.
 setView("auto");

@@ -1,4 +1,3 @@
-/* Дизайн-токены */
 :root {
     --primary: #20ad5a;
     --primary-dark: #128847;
@@ -10,7 +9,6 @@
     --shadow: 0 10px 30px rgba(20, 45, 35, 0.07);
 }
 
-/* Базовые стили */
 * {
     margin: 0;
     padding: 0;
@@ -37,6 +35,13 @@ a {
 button {
     font: inherit;
     cursor: pointer;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+    border-radius: 6px;
 }
 
 .container {
@@ -69,7 +74,6 @@ h3 { font-size: 15px; }
     letter-spacing: 1.2px;
 }
 
-/* Шапка */
 .site-header {
     position: sticky;
     top: 0;
@@ -107,9 +111,15 @@ h3 { font-size: 15px; }
     height: 34px;
     border-radius: 10px;
     color: white;
-    background: var(--primary);
+    background: transparent;
     font-size: 22px;
     font-weight: 800;
+}
+
+.logo-mark img {
+    display: block;
+    width: 100%;
+    height: 100%;
 }
 
 .main-nav {
@@ -188,7 +198,6 @@ h3 { font-size: 15px; }
     font-size: 12px;
 }
 
-/* Dashboard: CSS Grid Areas */
 .dashboard {
     margin-top: 35px;
     margin-bottom: 45px;
@@ -201,7 +210,6 @@ h3 { font-size: 15px; }
     gap: 24px;
 }
 
-/* Общие элементы */
 .card {
     padding: 23px;
     border: 1px solid var(--border);
@@ -238,7 +246,6 @@ h3 { font-size: 15px; }
     font-weight: 700;
 }
 
-/* Профиль */
 .profile {
     grid-area: profile;
     background: linear-gradient(145deg, #ffffff, #eaf7ee);
@@ -320,7 +327,6 @@ h3 { font-size: 15px; }
     to { width: 75%; }
 }
 
-/* Статистика */
 .statistics {
     grid-area: statistics;
 }
@@ -345,17 +351,21 @@ h3 { font-size: 15px; }
     justify-content: center;
     width: 45px;
     height: 45px;
-    flex-shrink: 0;
+    flex: 0 0 45px;
     border-radius: 13px;
-    font-size: 18px;
-    font-weight: 800;
     color: var(--primary-dark);
 }
 
-.green { background: #e4f5e9; }
-.orange { background: #fff0df; }
-.blue { background: #e5f1ff; }
-.purple { background: #f0eaff; }
+.stat-icon img {
+    display: block;
+    width: 25px;
+    height: 25px;
+}
+
+.green { background: linear-gradient(145deg, #e9fbed, #d5f5df); }
+.orange { background: linear-gradient(145deg, #fff5df, #ffe6cb); }
+.blue { background: linear-gradient(145deg, #eaf6ff, #d9ebff); }
+.purple { background: linear-gradient(145deg, #f4efff, #e9ddff); }
 
 .stat-info {
     min-width: 0;
@@ -379,7 +389,6 @@ h3 { font-size: 15px; }
     font-size: 10px;
 }
 
-/* Текущая тренировка */
 .training {
     grid-area: training;
 }
@@ -490,7 +499,6 @@ h3 { font-size: 15px; }
     width: 100%;
 }
 
-/* Расписание */
 .schedule {
     grid-area: schedule;
 }
@@ -559,7 +567,6 @@ h3 { font-size: 15px; }
     box-shadow: 0 3px 10px rgba(20, 45, 35, 0.10);
 }
 
-/* Рекомендации */
 .recommendations {
     grid-area: recommendations;
 }
@@ -595,7 +602,6 @@ h3 { font-size: 15px; }
     font-size: 11px;
 }
 
-/* Подвал */
 .site-footer {
     padding: 23px 0;
     border-top: 1px solid var(--border);
@@ -625,12 +631,43 @@ h3 { font-size: 15px; }
     font-size: 11px;
 }
 
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.social-links a {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    color: #fff;
+    background: #ffffff;
+    border: 1px solid #e8edf2;
+    box-shadow: 0 4px 12px rgba(20, 35, 50, .08);
+    transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.social-links a:hover {
+    background: #f0fbf4;
+    transform: translateY(-3px) scale(1.06);
+    box-shadow: 0 7px 16px rgba(22, 163, 74, .16);
+}
+
+.social-links img {
+    display: block;
+    width: 19px;
+    height: 19px;
+    filter: drop-shadow(0 1px 1px rgba(20, 35, 50, .10));
+}
+
 .back-top {
     color: var(--primary-dark);
     font-weight: 800;
 }
 
-/* Автоматическая мобильная версия */
 @media (max-width: 768px) {
     html {
         scroll-padding-top: 140px;
@@ -666,12 +703,15 @@ h3 { font-size: 15px; }
         margin-top: 22px;
     }
 
+    body:not(.is-desktop) .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
     body:not(.is-desktop) .recommendation-grid {
         grid-template-columns: 1fr;
     }
 }
 
-/* Ручной мобильный режим */
 body.is-mobile .header-inner {
     flex-wrap: wrap;
     padding-top: 12px;
@@ -710,7 +750,6 @@ body.is-mobile .stats-grid {
     grid-template-columns: 1fr;
 }
 
-/* Узкие телефоны */
 @media (max-width: 480px) {
     .container {
         width: calc(100% - 28px);
@@ -766,7 +805,6 @@ body.is-mobile .stats-grid {
     }
 }
 
-/* Принудительный Desktop на узком экране */
 @media (max-width: 768px) {
     body.is-desktop {
         overflow-x: auto;
@@ -780,7 +818,6 @@ body.is-mobile .stats-grid {
     }
 }
 
-/* Уменьшение анимации */
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,

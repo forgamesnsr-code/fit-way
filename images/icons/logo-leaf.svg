@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="FitWay">
+<defs><linearGradient id="leaf" x1="7" y1="8" x2="40" y2="42" gradientUnits="userSpaceOnUse"><stop stop-color="#75E58A"/><stop offset=".52" stop-color="#22C55E"/><stop offset="1" stop-color="#07864A"/></linearGradient></defs>
+<path d="M40.8 5.8C24.4 5.2 10.8 9.5 6.8 21.2 4.1 29.1 8.6 36.4 16 36.4c12.1 0 20.5-14.1 24.8-30.6Z" fill="url(#leaf)"/>
+<path d="M8.2 43c7.6-13.8 16.5-22.4 29.5-31.2C24.5 22.3 17.7 31.1 13.4 44" fill="none" stroke="#087443" stroke-width="2.7" stroke-linecap="round"/>
+<path d="M14 28c5.7-2.8 10.8-6.6 15.2-11.2" fill="none" stroke="#D9FBE3" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+</svg>
