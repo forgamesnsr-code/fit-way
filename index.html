@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitWay — Персональный фитнес-дашборд</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo">
+        <img src="images/icons/logo-leaf.svg" alt="FitWay Logo" class="logo__icon" />
+        <span class="logo__text">FitWay</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#profile" class="nav__link">Профиль</a>
+        <a href="#stats" class="nav__link">Статистика</a>
+        <a href="#current-workout" class="nav__link">Тренировка</a>
+        <a href="#schedule" class="nav__link">Расписание</a>
+        <a href="#recommendations" class="nav__link">Рекомендации</a>
+      </nav>
+
+      <div class="header__controls">
+        <div class="view-switcher" role="group" aria-label="Переключение вида">
+          <button type="button" class="view-btn is-active" data-view="desktop">Desktop</button>
+          <button type="button" class="view-btn" data-view="mobile">Mobile</button>
+        </div>
+        <a href="#profile" class="user">
+          <img src="images/avatar.jpg" alt="" class="user__avatar" />
+          <span>Анна</span>
+        </a>
+        <button type="button" class="btn btn--outline" id="authBtn">Выйти</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="dashboard container">
+    <!-- Профиль пользователя -->
+    <section id="profile" class="card profile" aria-label="Профиль пользователя">
+      <span class="card__badge">Pro</span>
+      <div class="profile__content">
+        <img src="images/avatar.jpg" alt="Анна Смирнова, портрет в спортзале" class="profile__avatar" />
+        <div class="profile__info">
+          <p class="eyebrow">ЗДОРОВЬЕ · ДВИЖЕНИЕ · РЕЗУЛЬТАТ</p>
+          <h1 class="profile__name">Анна Смирнова</h1>
+          <p class="profile__bio">Цель: выносливость и тонус · Уровень: средний</p>
+        </div>
+      </div>
+      <div class="profile__progress">
+        <div class="profile__progress-header">
+          <span>Текущий прогресс цели</span>
+          <strong>78%</strong>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-bar__fill" style="width: 78%;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Статистика -->
+    <section id="stats" class="stats" aria-label="Статистика">
+      <h2 class="section-title">Статистика</h2>
+      <div class="stats__grid">
+        <article class="card stat-card">
+          <div class="stat-card__top">
+            <img src="images/icons/dumbbell.svg" alt="" class="stat-card__icon" />
+            <span class="stat-card__label">Тренировки</span>
+          </div>
+          <div class="stat-card__value">24</div>
+          <div class="stat-card__meta">за этот месяц</div>
+        </article>
+
+        <article class="card stat-card">
+          <div class="stat-card__top">
+            <img src="images/icons/flame.svg" alt="" class="stat-card__icon" />
+            <span class="stat-card__label">Калории</span>
+          </div>
+          <div class="stat-card__value">12 450</div>
+          <div class="stat-card__meta">ккал сожжено</div>
+        </article>
+
+        <article class="card stat-card">
+          <div class="stat-card__top">
+            <img src="images/icons/activity.svg" alt="" class="stat-card__icon" />
+            <span class="stat-card__label">Активность</span>
+          </div>
+          <div class="stat-card__value">9 ч 40 м</div>
+          <div class="stat-card__meta">время в движении</div>
+        </article>
+
+        <article class="card stat-card">
+          <div class="stat-card__top">
+            <img src="images/icons/target.svg" alt="" class="stat-card__icon" />
+            <span class="stat-card__label">Прогресс</span>
+          </div>
+          <div class="stat-card__value">78%</div>
+          <div class="stat-card__meta">до цели месяца</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Текущая тренировка -->
+    <section id="current-workout" class="card current-workout" aria-label="Текущая тренировка">
+      <span class="card__badge card__badge--green">Сегодня</span>
+      <div class="workout__media">
+        <figure class="photo"><img src="images/workout-strength.jpg" alt="Девушка приседает с гантелями на коврике" class="workout__img" /><figcaption>Приседания с гантелями</figcaption></figure>
+      </div>
+      <div class="workout__body">
+        <p class="eyebrow">ТЕКУЩАЯ ТРЕНИРОВКА</p>
+        <h2 class="workout__title">Силовой комплекс на всё тело</h2>
+        <div class="workout__meta">
+          <span>Длительность: <strong>35 мин</strong></span>
+          <span>Сложность: <strong>Средний</strong></span>
+          <span>Расход: <strong>320 ккал</strong></span>
+        </div>
+        <ul class="workout__steps">
+          <li>Разминка и суставная гимнастика — 5 мин</li>
+          <li>Приседания с гантелями — 3 подхода по 12 раз</li>
+          <li>Тяга в наклоне и планка — 3 круга</li>
+          <li>Заминка и растяжка — 5 мин</li>
+        </ul>
+        <button type="button" class="btn btn--primary btn--large" id="startWorkoutBtn">Начать тренировку</button>
+      </div>
+    </section>
+
+    <!-- Расписание -->
+    <aside id="schedule" class="card schedule" aria-label="Расписание тренировок">
+      <h2 class="section-title">Расписание</h2>
+      <ul class="schedule__list">
+        <li class="schedule__item">
+          <div class="schedule__date">
+            <span class="schedule__day">Пн</span>
+            <span class="schedule__time">08:00</span>
+          </div>
+          <div class="schedule__info">
+            <h3 class="schedule__name">Силовые тренировки</h3>
+            <p class="schedule__desc">30 мин · Средний</p>
+          </div>
+        </li>
+        <li class="schedule__item">
+          <div class="schedule__date">
+            <span class="schedule__day">Ср</span>
+            <span class="schedule__time">19:00</span>
+          </div>
+          <div class="schedule__info">
+            <h3 class="schedule__name">Йога и растяжка</h3>
+            <p class="schedule__desc">25 мин · Любой</p>
+          </div>
+        </li>
+        <li class="schedule__item">
+          <div class="schedule__date">
+            <span class="schedule__day">Пт</span>
+            <span class="schedule__time">07:30</span>
+          </div>
+          <div class="schedule__info">
+            <h3 class="schedule__name">Кардио со скакалкой</h3>
+            <p class="schedule__desc">20 мин · Высокий</p>
+          </div>
+        </li>
+        <li class="schedule__item">
+          <div class="schedule__date">
+            <span class="schedule__day">Вс</span>
+            <span class="schedule__time">11:00</span>
+          </div>
+          <div class="schedule__info">
+            <h3 class="schedule__name">Восстановительная ходьба</h3>
+            <p class="schedule__desc">45 мин · Лёгкий</p>
+          </div>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- Рекомендации -->
+    <section id="recommendations" class="recommendations" aria-label="Рекомендации">
+      <h2 class="section-title">Рекомендации</h2>
+      <div class="recommendations__grid">
+        <article class="card rec-card">
+          <figure class="photo"><img src="images/workout-yoga.jpg" alt="Девушка выполняет позу воина на коврике" class="rec-card__img" /><figcaption>Поза воина на колене</figcaption></figure>
+          <div class="rec-card__content">
+            <h3 class="rec-card__title">Йога для восстановления</h3>
+            <p class="rec-card__text">Добавьте 20 минут спокойной растяжки после силовой нагрузки, чтобы улучшить гибкость и снять напряжение.</p>
+          </div>
+        </article>
+
+        <article class="card rec-card">
+          <figure class="photo"><img src="images/workout-cardio.jpg" alt="Девушка прыгает через скакалку на площадке" class="rec-card__img" /><figcaption>Прыжки через скакалку</figcaption></figure>
+          <div class="rec-card__content">
+            <h3 class="rec-card__title">Интервальное кардио</h3>
+            <p class="rec-card__text">Короткие сессии со скакалкой по 15–20 минут помогут быстрее развить выносливость и ускорить метаболизм.</p>
+          </div>
+        </article>
+
+        <article class="card rec-card">
+          <figure class="photo"><img src="images/water.jpg" alt="Бутылка воды, часы и лимоны на скамейке" class="rec-card__img" /><figcaption>Вода после тренировки</figcaption></figure>
+          <div class="rec-card__content">
+            <h3 class="rec-card__title">Водный баланс</h3>
+            <p class="rec-card__text">Пейте воду небольшими глотками до, во время и после тренировки. Рекомендуемая норма — от 1.8 л в день.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo">
+        <img src="images/icons/logo-leaf.svg" alt="FitWay Logo" class="logo__icon" />
+        <span class="logo__text">FitWay</span>
+      </a>
+
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="#stats">Статистика</a>
+        <a href="#current-workout">Тренировки</a>
+        <a href="#schedule">Расписание</a>
+        <a href="#recommendations">Рекомендации</a>
+      </nav>
+
+      <div class="socials" aria-label="Социальные сети">
+        <a href="https://vk.com" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте" class="socials__link">
+          <img src="images/icons/vk.svg" alt="VK" />
+        </a>
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="socials__link">
+          <img src="images/icons/youtube.svg" alt="YouTube" />
+        </a>
+        <a href="https://t.me" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="socials__link">
+          <img src="images/icons/telegram.svg" alt="Telegram" />
+        </a>
+      </div>
+
+      <p class="footer__copy">© 2026 FitWay. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
